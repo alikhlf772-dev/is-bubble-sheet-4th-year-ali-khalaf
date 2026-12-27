@@ -103,6 +103,11 @@
   .bye{margin:16px 0 2px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:10px;justify-content:center}
   .bye:before,.bye:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
   .bye-name{font-family:Georgia,serif;font-size:22px;color:var(--cyan3);margin:6px 0 0;letter-spacing:3px}
+  .intro .sign{margin:14px 0 0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;
+    font-size:24px;letter-spacing:2.5px;direction:ltr;line-height:1.2;
+    background:linear-gradient(135deg,var(--cyan3),var(--cyan) 55%,var(--cyan2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 12px rgba(38,227,214,.28))}
 
   /* ---- السؤال ---- */
   .qpill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--cyan3);
@@ -200,6 +205,7 @@
 
   @media (max-width:430px){
     .wm{background-size:300px 150px}
+    .intro .sign{font-size:21px}
     .wrap{padding:10px 10px 26px}
     .card{padding:15px 12px;border-radius:18px}
     .q-text{font-size:16.5px}
@@ -426,6 +432,7 @@
     });
     pad.appendChild(b);
     pad.appendChild(el("p","bye","بالتوفيق والنجاح"));
+    pad.appendChild(el("p","sign","Ali Khalaf"));
     card.appendChild(pad);
     screenEl.appendChild(card);
   }
@@ -1062,6 +1069,7 @@
 </script>
 </body>
 </html>
+
 
 
 
