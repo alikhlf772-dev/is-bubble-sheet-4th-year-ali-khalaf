@@ -22,7 +22,7 @@
 <style>
   :root{
     --bg0:#03101a; --bg1:#061c28; --bg2:#082532;
-    --card:rgba(10,30,42,.92); --card2:rgba(7,22,32,.96);
+    --card:rgba(10,30,42,.86); --card2:rgba(7,22,32,.93);
     --line:rgba(64,220,235,.16); --line2:rgba(64,220,235,.30);
     --ink:#eaf7fb; --muted:#8fb4c6;
     --cyan:#26e3d6; --cyan2:#0ea5c9; --cyan3:#7ff3ff;
@@ -44,7 +44,7 @@
   }
   /* ---- علامة مائية ---- */
   .wm{position:fixed;inset:0;z-index:0;pointer-events:none;display:flex;flex-direction:column;
-      align-items:center;justify-content:center;gap:2vh;opacity:.055;user-select:none}
+      align-items:center;justify-content:center;gap:2vh;opacity:.10;user-select:none}
   .wm span{font-weight:900;letter-spacing:2px;color:#bff4ff;line-height:1}
   .wm span:nth-child(1){font-size:clamp(54px,17vw,150px)}
   .wm span:nth-child(2){font-size:clamp(38px,12vw,110px);font-family:Georgia,serif;letter-spacing:6px}
@@ -67,6 +67,7 @@
 
   /* ---- شريط التقدم ---- */
   .barwrap{padding:2px 0 10px}
+  .barwrap.nobar{visibility:hidden;height:0;padding:0;overflow:hidden}
   .barline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}
   .pctxt{font-size:12.5px;font-weight:800;color:var(--cyan3)}
   .bar{position:relative;height:9px;border-radius:999px;background:rgba(255,255,255,.08);overflow:visible}
@@ -107,10 +108,10 @@
   /* ---- السؤال ---- */
   .qpill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--cyan3);
     border:1px solid var(--line2);background:rgba(38,227,214,.08);border-radius:999px;padding:6px 12px;margin:0 0 10px}
-  .q-text{font-size:18.5px;font-weight:800;line-height:1.75;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
-  .q-text .num{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:10px;font-size:13px;
+  .q-text{font-size:18.5px;font-weight:800;line-height:1.75;margin:0 0 14px;display:block}
+  .q-text .num{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:10px;font-size:13px;vertical-align:middle;margin-inline-end:8px;
     background:linear-gradient(145deg,rgba(38,227,214,.22),rgba(14,165,201,.16));color:var(--cyan3);border:1px solid var(--line2)}
-  .imp-badge{display:inline-block;font-size:11px;font-weight:900;line-height:1;padding:5px 9px;border-radius:999px;
+  .imp-badge{display:inline-block;vertical-align:middle;margin-inline-start:8px;font-size:11px;font-weight:900;line-height:1;padding:5px 9px;border-radius:999px;
     background:linear-gradient(135deg,var(--cyan3),var(--cyan2));color:#04242c;white-space:nowrap}
   .opts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
   .opt{width:100%;display:flex;align-items:center;gap:11px;font:inherit;text-align:right;cursor:pointer;
@@ -144,11 +145,11 @@
   /* ---- النتيجة ---- */
   .result{text-align:center}
   .rh{display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:900;margin:0 0 14px}
-  .ring{--p:0;width:196px;height:196px;border-radius:50%;margin:4px auto 14px;display:grid;place-items:center;
+  .ring{--p:0;position:relative;width:196px;height:196px;border-radius:50%;margin:4px auto 14px;
     background:conic-gradient(from -90deg, var(--cyan3) 0, var(--cyan) calc(var(--p) * 1%), rgba(255,255,255,.07) 0);
     box-shadow:0 0 34px -8px rgba(38,227,214,.55)}
-  .ringin{width:156px;height:156px;border-radius:50%;background:radial-gradient(circle at 50% 30%, #0b2734, #061722 70%);
-    display:grid;place-items:center;border:1px solid rgba(38,227,214,.18)}
+  .ringin{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:156px;height:156px;border-radius:50%;
+    background:radial-gradient(circle at 50% 30%, #0b2734, #061722 70%);display:grid;place-items:center;border:1px solid rgba(38,227,214,.18)}
   .pctv{font-size:36px;font-weight:900;color:#fff;letter-spacing:-1px}
   .scoreline{font-size:15px;color:var(--muted);margin:0 0 4px}
   .statrow{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0 12px}
@@ -400,6 +401,7 @@
     seekEnabledSet(false);
     setBar(0, false);
     pctEl.textContent = "٠٪";
+    document.getElementById("barWrap").classList.add("nobar");
     header({});
     screenEl.innerHTML = "";
 
@@ -445,11 +447,12 @@
     answered = false;
     var item = QS[idx];
     header({ back: idx > 0 });
+    document.getElementById("barWrap").classList.remove("nobar");
     setBar(idx / QS.length);
     screenEl.innerHTML = "";
+    screenEl.appendChild(el("div","qpill","السؤال " + d(idx+1) + " من " + d(QS.length)));
 
     var card = el("section","card");
-    card.appendChild(el("div","qpill","السؤال " + d(idx+1) + " من " + d(QS.length)));
 
     var h = el("h1","q-text");
     h.appendChild(el("span","num", d(idx+1)));
@@ -847,9 +850,11 @@
   }
 
 
+
   function renderTransition(){
     seekEnabledSet(false);
     header({});
+    document.getElementById("barWrap").classList.add("nobar");
     setBar(TF_START / QS.length);
     screenEl.innerHTML = "";
 
@@ -983,6 +988,7 @@
   function renderResult(){
     seekEnabledSet(false);
     clearProgress();
+    document.getElementById("barWrap").classList.remove("nobar");
     setBar(1);
     header({ home: true });
     screenEl.innerHTML = "";
