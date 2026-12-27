@@ -3,290 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0e1211">
+<meta name="theme-color" content="#03101a">
 <title>اختبار أنظمة المعلومات Information Systems</title>
-<meta name="description" content="٢٧٨ سؤال اختيار من متعدد وصح وخطأ في مادة أنظمة المعلومات، منها أسئلة مهمة معلّمة، مع النتيجة وإعادة الاختبار.">
+<meta name="description" content="٢٧٨ سؤال اختيار من متعدد وصح وخطأ في مادة أنظمة المعلومات، منها أسئلة مهمة معلّمة، مع النتيجة والمراجعة وإعادة الاختبار.">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="اختبار أنظمة المعلومات Information Systems">
-<meta property="og:description" content="٢٧٨ سؤال اختيار من متعدد وصح وخطأ في مادة أنظمة المعلومات، منها أسئلة مهمة معلّمة، مع النتيجة وإعادة الاختبار.">
+<meta property="og:description" content="٢٧٨ سؤال اختيار من متعدد وصح وخطأ في مادة أنظمة المعلومات، منها أسئلة مهمة معلّمة، مع النتيجة والمراجعة وإعادة الاختبار.">
 <meta property="og:url" content="https://alikhlf772-dev.github.io/is-bubble-sheet-4th-year-ali-khalaf/">
 <meta property="og:image" content="https://alikhlf772-dev.github.io/is-bubble-sheet-4th-year-ali-khalaf/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="اختبار أنظمة المعلومات Information Systems">
-<meta name="twitter:description" content="٢٧٨ سؤال اختيار من متعدد وصح وخطأ في مادة أنظمة المعلومات، منها أسئلة مهمة معلّمة، مع النتيجة وإعادة الاختبار.">
+<meta name="twitter:description" content="٢٧٨ سؤال اختيار من متعدد وصح وخطأ في مادة أنظمة المعلومات، منها أسئلة مهمة معلّمة، مع النتيجة والمراجعة وإعادة الاختبار.">
 <meta name="twitter:image" content="https://alikhlf772-dev.github.io/is-bubble-sheet-4th-year-ali-khalaf/og-image.png">
 <style>
   :root{
-    --bg:#f4f2ec;
-    --card:#ffffff;
-    --ink:#1d2b32;
-    --muted:#6b7a80;
-    --line:#e4e0d6;
-    --accent:#0f6f66;
-    --accent-soft:#e6f2f0;
-    --good:#1e8e5a;
-    --good-soft:#e7f6ee;
-    --bad:#c0392b;
-    --bad-soft:#fdecea;
-    --radius:16px;
-    --bar-bg:#e7e3d9;
-    --opt-bg:#fbfaf7;
-    --key-bg:#efebe1;
-    --key-ink:#5c6b70;
-    --good-line:#8ed0ab;
-    --good-key-bg:#c9ebd8;
-    --good-key-ink:#14663f;
-    --bad-line:#efb3ab;
-    --bad-key-bg:#f7cfc9;
-    --bad-key-ink:#8e2a1e;
-    --good-fb-line:#bfe3cf;
-    --bad-fb-line:#f0c3bb;
-    --btn-ink:#ffffff;
-    --card-shadow:0 1px 2px rgba(29,43,50,.04),0 10px 24px -18px rgba(29,43,50,.35);
-  }
-  html[data-theme="dark"]{
-    --bg:#0e1211;
-    --card:#161c1a;
-    --ink:#eef3f0;
-    --muted:#98a6a1;
-    --line:#243029;
-    --accent:#4fc3ae;
-    --accent-soft:#16302c;
-    --good:#57cf94;
-    --good-soft:#133024;
-    --bad:#f07a6c;
-    --bad-soft:#33201d;
-    --bar-bg:#22302b;
-    --opt-bg:#121816;
-    --key-bg:#1d2724;
-    --key-ink:#a9b6b1;
-    --good-line:#2f6b4c;
-    --good-key-bg:#1b4633;
-    --good-key-ink:#8fe3b8;
-    --bad-line:#7a3a34;
-    --bad-key-bg:#4a2622;
-    --bad-key-ink:#ffb0a4;
-    --good-fb-line:#2f6b4c;
-    --bad-fb-line:#7a3a34;
-    --btn-ink:#06231f;
-    --card-shadow:0 1px 2px rgba(0,0,0,.3),0 10px 24px -18px rgba(0,0,0,.6);
+    --bg0:#03101a; --bg1:#061c28; --bg2:#082532;
+    --card:rgba(10,30,42,.92); --card2:rgba(7,22,32,.96);
+    --line:rgba(64,220,235,.16); --line2:rgba(64,220,235,.30);
+    --ink:#eaf7fb; --muted:#8fb4c6;
+    --cyan:#26e3d6; --cyan2:#0ea5c9; --cyan3:#7ff3ff;
+    --good:#25c977; --goodbg:rgba(37,201,119,.12); --goodline:rgba(37,201,119,.55);
+    --bad:#ef5350; --badbg:rgba(239,83,80,.10); --badline:rgba(239,83,80,.55);
+    --radius:22px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
-    background:var(--bg);
-    color:var(--ink);
-    font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Geeza Pro",system-ui,-apple-system,sans-serif;
-    font-size:17px;
-    line-height:1.7;
-    min-height:100vh;
-    padding:14px 14px calc(24px + env(safe-area-inset-bottom));
-    display:flex;
-    justify-content:center;
+    min-height:100vh; color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(38,227,214,.16), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(14,165,201,.14), transparent 60%),
+      radial-gradient(700px 500px at 50% 110%, rgba(38,227,214,.10), transparent 60%),
+      linear-gradient(180deg, var(--bg0), var(--bg1) 45%, var(--bg2));
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
   }
+  /* ---- علامة مائية ---- */
+  .wm{position:fixed;inset:0;z-index:0;pointer-events:none;display:flex;flex-direction:column;
+      align-items:center;justify-content:center;gap:2vh;opacity:.055;user-select:none}
+  .wm span{font-weight:900;letter-spacing:2px;color:#bff4ff;line-height:1}
+  .wm span:nth-child(1){font-size:clamp(54px,17vw,150px)}
+  .wm span:nth-child(2){font-size:clamp(38px,12vw,110px);font-family:Georgia,serif;letter-spacing:6px}
+  .wm span:nth-child(3){font-size:clamp(22px,6vw,44px);letter-spacing:10px;opacity:.7}
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:14px 14px 34px}
 
-  /* watermark */
-  .wm{
-    position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
-    display:flex;flex-direction:column;justify-content:space-around;align-items:center;
-  }
-  .wm span{
-    font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800;
-    font-size:clamp(46px,17vw,110px);line-height:1;letter-spacing:.06em;
-    color:var(--accent);opacity:.055;transform:rotate(-14deg);white-space:nowrap;
-  }
+  /* ---- الهيدر ---- */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 10px}
+  .hdrs{width:38px;display:flex;align-items:center}
+  .brand{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;font-size:15.5px;font-weight:800;text-align:center}
+  .brand .dot{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(145deg,var(--cyan),var(--cyan2));color:#04202a;font-size:17px;
+    box-shadow:0 0 0 1px rgba(255,255,255,.12), 0 6px 18px -8px rgba(38,227,214,.9)}
+  .count{font-size:12.5px;font-weight:700;color:var(--cyan3);border:1px solid var(--line2);
+    background:rgba(38,227,214,.08);border-radius:999px;padding:6px 12px;white-space:nowrap}
+  .hdr{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .iconbtn{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);
+    color:var(--cyan3);display:grid;place-items:center;font-size:16px;cursor:pointer}
+  .iconbtn:active{transform:translateY(1px)}
 
-  .wrap{width:100%;max-width:560px;position:relative;z-index:1}
+  /* ---- شريط التقدم ---- */
+  .barwrap{padding:2px 0 10px}
+  .barline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}
+  .pctxt{font-size:12.5px;font-weight:800;color:var(--cyan3)}
+  .bar{position:relative;height:9px;border-radius:999px;background:rgba(255,255,255,.08);overflow:visible}
+  .bar.seek{cursor:ew-resize;touch-action:none}
+  .bar i{position:absolute;top:0;bottom:0;right:0;width:0;border-radius:999px;
+    background:linear-gradient(90deg,var(--cyan2),var(--cyan3));box-shadow:0 0 14px rgba(38,227,214,.55)}
+  .bar-dot{position:absolute;top:50%;left:0;margin-left:-1px;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;
+    background:#fff;box-shadow:0 0 10px rgba(38,227,214,.9)}
 
-  header.top{
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    padding:6px 4px 12px;
-  }
-  .brand{display:flex;align-items:center;gap:10px;min-width:0}
-  .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
-  .brand b{font-size:18px;font-weight:700;letter-spacing:.2px}
-  .count{
-    font-size:14px;color:var(--muted);white-space:nowrap;
-    background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px;
-  }
+  /* ---- كروت ---- */
+  .card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);
+    border-radius:var(--radius);padding:18px 16px;box-shadow:0 18px 40px -28px #000, inset 0 1px 0 rgba(255,255,255,.03)}
+  .card + .card{margin-top:14px}
 
-  .bar{height:6px;background:var(--bar-bg);border-radius:999px;overflow:visible;margin:0 2px 12px;position:relative}
-  .bar.seek{cursor:pointer;touch-action:none}
-  .bar.seek::before{content:"";position:absolute;left:0;right:0;top:-11px;bottom:-11px;cursor:pointer}
-  .bar > i{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .35s ease;position:relative}
-  .bar-dot{position:absolute;left:0;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
-    background:var(--accent);border:2px solid var(--card);box-shadow:0 1px 4px rgba(0,0,0,.28)}
-  .bar:not(.seek) .bar-dot{display:none}
-
-  .sec-pill{
-    display:none;align-items:center;gap:7px;margin:0 2px 10px;
-    font-size:13.5px;font-weight:700;color:var(--accent);
-  }
-  .sec-pill.show{display:flex}
-  .sec-pill i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
-
-  .card{
-    position:relative;overflow:hidden;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:var(--radius);
-    padding:20px 18px;
-    box-shadow:var(--card-shadow);
-  }
-  .wmcard{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:0}
-  .wmcard span{
-    font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800;
-    font-size:clamp(40px,14vw,72px);line-height:1;letter-spacing:.06em;
-    color:var(--accent);opacity:.06;transform:rotate(-14deg);white-space:nowrap;
-  }
-  .card > *:not(.wmcard){position:relative;z-index:1}
-
-  .q-text{font-size:19px;font-weight:600;line-height:1.8;margin:0 0 16px}
-  .q-text .num{color:var(--accent);font-weight:700;margin-inline-end:6px}
-
-  .opts{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
-  .opt{
-    display:flex;align-items:flex-start;gap:11px;width:100%;text-align:right;
-    background:var(--opt-bg);border:1.5px solid var(--line);border-radius:12px;
-    padding:13px 14px;font:inherit;color:inherit;cursor:pointer;
-    transition:background .15s,border-color .15s,transform .06s;
-  }
-  .opt:active{transform:scale(.995)}
-  .opt .key{
-    flex:none;width:28px;height:28px;border-radius:8px;
-    display:grid;place-items:center;font-size:14px;font-weight:700;
-    background:var(--key-bg);color:var(--key-ink);margin-top:1px;
-  }
-  .opt .txt{flex:1;min-width:0}
-  .opt .mark{flex:none;font-size:16px;font-weight:700;align-self:center;opacity:0;transition:opacity .15s}
-
-  .opt.locked{cursor:default}
-  .opt.locked:not(.is-right):not(.is-wrong){opacity:.62}
-  .opt.is-right{background:var(--good-soft);border-color:var(--good-line)}
-  .opt.is-right .key{background:var(--good-key-bg);color:var(--good-key-ink)}
-  .opt.is-right .mark{opacity:1;color:var(--good)}
-  .opt.is-wrong{background:var(--bad-soft);border-color:var(--bad-line)}
-  .opt.is-wrong .key{background:var(--bad-key-bg);color:var(--bad-key-ink)}
-  .opt.is-wrong .mark{opacity:1;color:var(--bad)}
-
-  .fb{
-    margin-top:14px;border-radius:12px;padding:11px 13px;font-size:15.5px;
-    display:none;line-height:1.65;
-  }
-  .fb.show{display:block}
-  .fb.ok{background:var(--good-soft);color:var(--good-key-ink);border:1px solid var(--good-fb-line)}
-  .fb.no{background:var(--bad-soft);color:var(--bad-key-ink);border:1px solid var(--bad-fb-line)}
-  .fb b{font-weight:700}
-
-  .actions{margin-top:16px;display:flex;justify-content:flex-start}
-  .btn{
-    appearance:none;border:0;border-radius:12px;padding:13px 26px;
-    font:inherit;font-weight:700;font-size:17px;cursor:pointer;
-    background:var(--accent);color:var(--btn-ink);min-height:50px;
-    box-shadow:0 8px 18px -12px rgba(15,111,102,.9);
-  }
+  /* ---- البداية ---- */
+  .intro{text-align:center;padding:0;overflow:hidden}
+  .hero{position:relative;margin:-1px -1px 0;padding:16px 12px 4px;
+    background:radial-gradient(120% 90% at 50% 0%, rgba(38,227,214,.18), transparent 62%)}
+  .hero svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;filter:drop-shadow(0 12px 30px rgba(38,227,214,.35))}
+  .h-title{font-size:clamp(23px,6.6vw,30px);font-weight:900;margin:6px 0 2px;letter-spacing:-.2px}
+  .en{font-size:14px;letter-spacing:2px;color:var(--cyan);font-weight:700;margin:0 0 14px;direction:ltr}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px}
+  .stat{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);padding:9px 6px}
+  .stat .lbl{font-size:11px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:4px;margin-bottom:5px}
+  .stat .val{font-size:13.5px;font-weight:800;color:#fff}
+  .intro .pad{padding:0 16px 18px}
+  .btn{width:100%;min-height:54px;border:0;border-radius:16px;font:inherit;font-size:17px;font-weight:900;
+    color:#03242c;cursor:pointer;background:linear-gradient(135deg,var(--cyan3),var(--cyan) 45%,var(--cyan2));
+    box-shadow:0 14px 30px -14px rgba(38,227,214,.85), inset 0 1px 0 rgba(255,255,255,.5);
+    display:inline-flex;align-items:center;justify-content:center;gap:9px}
   .btn:active{transform:translateY(1px)}
-  .btn[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
-  .btn.ghost{background:var(--card);color:var(--accent);border:1.5px solid var(--accent)}
+  .btn:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}
+  .bye{margin:16px 0 2px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:10px;justify-content:center}
+  .bye:before,.bye:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+  .bye-name{font-family:Georgia,serif;font-size:22px;color:var(--cyan3);margin:6px 0 0;letter-spacing:3px}
 
-  /* section intro */
-  .intro{text-align:center;padding:30px 18px 26px}
-  .intro h2{font-size:25px;font-weight:800;margin:0 0 8px}
-  .intro .sub{color:var(--muted);font-size:15.5px;margin:0}
-  .intro .en{
-    color:var(--muted);font-size:15px;letter-spacing:.14em;
-    margin:7px 0 0;
+  /* ---- السؤال ---- */
+  .qpill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--cyan3);
+    border:1px solid var(--line2);background:rgba(38,227,214,.08);border-radius:999px;padding:6px 12px;margin:0 0 10px}
+  .q-text{font-size:18.5px;font-weight:800;line-height:1.75;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+  .q-text .num{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:10px;font-size:13px;
+    background:linear-gradient(145deg,rgba(38,227,214,.22),rgba(14,165,201,.16));color:var(--cyan3);border:1px solid var(--line2)}
+  .imp-badge{display:inline-block;font-size:11px;font-weight:900;line-height:1;padding:5px 9px;border-radius:999px;
+    background:linear-gradient(135deg,var(--cyan3),var(--cyan2));color:#04242c;white-space:nowrap}
+  .opts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  .opt{width:100%;display:flex;align-items:center;gap:11px;font:inherit;text-align:right;cursor:pointer;
+    background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:13px 12px;
+    color:var(--ink);min-height:54px;transition:border-color .15s, background .15s, transform .1s}
+  .opt:active{transform:translateY(1px)}
+  .opt .key{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;
+    color:var(--cyan3);border:1px solid var(--line2);background:rgba(38,227,214,.07)}
+  .opt .txt{flex:1;min-width:0;font-size:15.5px;line-height:1.6;font-weight:600}
+  .opt .mark{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(255,255,255,.18);
+    display:grid;place-items:center;font-size:13px;color:transparent}
+  .opt.locked{cursor:default}
+  .opt.correct{background:var(--goodbg);border-color:var(--goodline)}
+  .opt.correct .key{border-color:var(--goodline);background:rgba(37,201,119,.18);color:#9df0c4}
+  .opt.correct .mark{border-color:var(--good);background:var(--good);color:#04231a}
+  .opt.wrong{background:var(--badbg);border-color:var(--badline)}
+  .opt.wrong .key{border-color:var(--badline);background:rgba(239,83,80,.16);color:#ffc0be}
+  .opt.wrong .mark{border-color:var(--bad);background:var(--bad);color:#2a0808}
+  .opt.dim{opacity:.62}
+  .fb{margin-top:12px;border-radius:14px;padding:0;overflow:hidden}
+  .fb:empty{display:none}
+  .fbx{border-radius:14px;padding:11px 13px;border:1px solid;font-size:14px;line-height:1.7}
+  .fbx.bad{background:var(--badbg);border-color:var(--badline);color:#ffd4d2}
+  .fbx.good{background:var(--goodbg);border-color:var(--goodline);color:#c9f7dc}
+  .fbx .row{display:flex;align-items:flex-start;gap:7px}
+  .fbx .row + .row{margin-top:5px}
+  .fbx b{flex:none}
+  .actions{display:flex;gap:9px;margin-top:14px}
+  .actions .btn{min-height:50px;font-size:15.5px}
+
+  /* ---- النتيجة ---- */
+  .result{text-align:center}
+  .rh{display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:900;margin:0 0 14px}
+  .ring{--p:0;width:196px;height:196px;border-radius:50%;margin:4px auto 14px;display:grid;place-items:center;
+    background:conic-gradient(from -90deg, var(--cyan3) 0, var(--cyan) calc(var(--p) * 1%), rgba(255,255,255,.07) 0);
+    box-shadow:0 0 34px -8px rgba(38,227,214,.55)}
+  .ringin{width:156px;height:156px;border-radius:50%;background:radial-gradient(circle at 50% 30%, #0b2734, #061722 70%);
+    display:grid;place-items:center;border:1px solid rgba(38,227,214,.18)}
+  .pctv{font-size:36px;font-weight:900;color:#fff;letter-spacing:-1px}
+  .scoreline{font-size:15px;color:var(--muted);margin:0 0 4px}
+  .statrow{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0 12px}
+  .rstat{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);padding:11px 10px;
+    display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .rstat .n{font-size:19px;font-weight:900}
+  .rstat .t{font-size:12px;color:var(--muted)}
+  .rstat.ok{border-color:var(--goodline);background:var(--goodbg)}
+  .rstat.ok .n{color:#9df0c4}
+  .rstat.no{border-color:var(--badline);background:var(--badbg)}
+  .rstat.no .n{color:#ffc0be}
+  .eval{border:1px solid var(--line2);border-radius:14px;background:rgba(38,227,214,.07);padding:11px 12px;
+    font-size:14.5px;font-weight:800;color:var(--cyan3);margin:0 0 4px}
+  .eval .sub{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-top:4px}
+
+  /* ---- المراجعة ---- */
+  .review{margin-top:14px;padding:16px 14px}
+  .rv-h{display:flex;align-items:center;gap:8px;font-size:17.5px;font-weight:900;margin:0 0 12px}
+  .rv-sum{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+  .rv-pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;border-radius:999px;
+    padding:5px 11px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+  .rv-pill.ok{background:var(--goodbg);color:#9df0c4;border-color:var(--goodline)}
+  .rv-pill.no{background:var(--badbg);color:#ffc0be;border-color:var(--badline)}
+  .rv-t{font-size:14.5px;font-weight:800;margin:14px 0 8px;display:flex;align-items:center;gap:7px}
+  .rv-t .n{font-size:12.5px;color:var(--muted);font-weight:700}
+  .rv-t.no{color:#ff9d9a}
+  .rv-t.ok{color:#8ce7b6}
+  .rv-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .rv-item{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);overflow:hidden}
+  .rv-item.no{border-color:var(--badline);background:rgba(239,83,80,.06)}
+  .rv-item.ok{border-color:var(--goodline);background:rgba(37,201,119,.05)}
+  .rv-head{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;color:inherit;
+    font:inherit;text-align:right;padding:11px 12px;cursor:pointer}
+  .rv-ico{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900}
+  .rv-item.ok .rv-ico{background:var(--good);color:#04231a}
+  .rv-item.no .rv-ico{background:var(--bad);color:#2a0808}
+  .rv-head .rv-q{flex:1;min-width:0;font-size:14.5px;font-weight:700;line-height:1.6}
+  .rv-head .chev{flex:none;color:var(--muted);font-size:12px;transition:transform .15s}
+  .rv-item.open .chev{transform:rotate(180deg)}
+  .rv-body{padding:0 12px 12px;display:none}
+  .rv-item.open .rv-body{display:block}
+  .rv-line{font-size:13.5px;line-height:1.7;display:flex;gap:7px;align-items:flex-start;margin-top:6px}
+  .rv-line b{flex:none}
+  .rv-line.good{color:#9df0c4}
+  .rv-line.bad{color:#ffc0be}
+  .rv-empty{font-size:14px;color:var(--muted);margin:0}
+  .rv-toggle{width:100%;text-align:center;font:inherit;font-weight:800;font-size:14.5px;background:rgba(255,255,255,.04);
+    color:var(--cyan3);border:1px solid var(--line2);border-radius:12px;padding:11px;cursor:pointer;margin-top:10px;min-height:46px}
+
+  @media (max-width:430px){
+    .wrap{padding:10px 10px 26px}
+    .card{padding:15px 12px;border-radius:18px}
+    .q-text{font-size:16.5px}
+    .opt .txt{font-size:14.5px}
+    .opt{padding:11px 10px;min-height:50px}
+    .stat .val{font-size:12px}
+    .stat .lbl{font-size:10px}
+    .ring{width:168px;height:168px}
+    .ringin{width:134px;height:134px}
+    .pctv{font-size:31px}
+    .brand{font-size:14px}
   }
-  .intro .actions{justify-content:center;margin-top:22px}
-
-  /* result */
-  .result{text-align:center;padding:26px 18px 22px}
-  .who{font-size:16px;color:var(--muted);margin:0 0 18px}
-  .ring{--p:0;width:168px;height:168px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;
-    background:conic-gradient(from -90deg,var(--accent) calc(var(--p)*3.6deg),var(--line) 0)}
-  .ringin{width:78%;height:78%;border-radius:50%;background:var(--card);display:grid;place-items:center;
-    box-shadow:inset 0 0 0 1px var(--line)}
-  .pctv{font-size:32px;font-weight:800;color:var(--ink)}
-  .scoreline{font-size:18px;color:var(--muted);margin:0}
-  .result .lead{color:var(--muted);font-size:15px;margin:0 0 6px}
-  .score{font-size:44px;font-weight:800;line-height:1.15;margin:0}
-  .score .of{font-size:22px;color:var(--muted);font-weight:600}
-  .pct{
-    display:inline-block;margin-top:10px;padding:5px 16px;border-radius:999px;
-    background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:17px;
-  }
-  .msg{margin:16px 0 0;font-size:17px;line-height:1.7}
-  .bye{margin:20px 0 0;font-size:17px;font-weight:700;color:var(--muted)}
-  .bye-name{margin:4px 0 0;font-size:26px;font-weight:700;color:var(--accent);letter-spacing:.5px}
-  .result .actions{justify-content:center;margin-top:22px}
-
-  @media (max-width:360px){
-    body{font-size:16px}
-    .q-text{font-size:17.5px}
-  }
-
-  /* name screen */
-  .namewrap{margin:4px 0 2px}
-  .nameinput{
-    width:100%;font-family:inherit;font-size:17px;color:var(--ink);
-    padding:13px 16px;border:1px solid var(--line);border-radius:14px;
-    background:var(--card);outline:none;text-align:right;
-  }
-  .nameinput:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,111,102,.12)}
-  .nameinput.err{border-color:var(--bad)}
-  .who{font-size:15px;color:var(--muted);margin:0 0 2px}
-
-  /* ---- مراجعة آخر الاختبار ---- */
-  .review{margin-top:14px;text-align:right;padding:20px 16px 18px}
-  .rv-h{font-size:19px;font-weight:800;margin:0 0 10px}
-  .rv-sum{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 4px}
-  .rv-pill{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:700;
-    border-radius:999px;padding:4px 12px;border:1px solid var(--line);background:var(--opt-bg)}
-  .rv-pill.ok{background:var(--good-soft);color:var(--good-key-ink);border-color:var(--good-line)}
-  .rv-pill.no{background:var(--bad-soft);color:var(--bad-key-ink);border-color:var(--bad-line)}
-  .rv-t{font-size:16.5px;font-weight:800;margin:20px 0 10px;display:flex;align-items:center;gap:8px}
-  .rv-t .n{font-weight:700;font-size:14px;color:var(--muted)}
-  .rv-t.no{color:var(--bad)}
-  .rv-t.ok{color:var(--good)}
-  .rv-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-  .rv-item{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--opt-bg)}
-  .rv-item.no{border-color:var(--bad-line);background:var(--bad-soft)}
-  .rv-q{font-size:15.5px;font-weight:600;line-height:1.75;margin:0 0 7px}
-  .rv-q .num{color:var(--accent);font-weight:700;margin-inline-end:5px}
-  .rv-line{font-size:14.5px;line-height:1.7;display:flex;gap:7px;align-items:flex-start}
-  .rv-line + .rv-line{margin-top:4px}
-  .rv-line b{flex:none;font-weight:700}
-  .rv-line.good{color:var(--good-key-ink)}
-  .rv-line.bad{color:var(--bad-key-ink)}
-  .rv-line span{flex:1;min-width:0}
-  .rv-empty{font-size:15.5px;color:var(--muted);margin:0}
-  .rv-toggle{width:100%;text-align:right;font:inherit;font-weight:700;font-size:15.5px;
-    background:var(--opt-bg);color:var(--accent);border:1.5px solid var(--line);
-    border-radius:12px;padding:11px 13px;cursor:pointer;min-height:46px}
-  .rv-toggle:active{transform:translateY(1px)}
-  .rv-body{margin-top:10px}
-  .rv-body[hidden]{display:none}
-  /* ---- شارة «مهم» ---- */
-  .imp-badge{display:inline-block;font-size:11.5px;font-weight:800;line-height:1;padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);margin-inline-start:7px;vertical-align:middle;white-space:nowrap}
 </style>
 </head>
 <body>
-<div class="wm" aria-hidden="true"><span>Alikhlf</span><span>Alikhlf</span><span>Alikhlf</span></div>
-
+<div class="wm" aria-hidden="true"><span>علي خلف</span><span>Alikhlf</span><span>ALIKHLF</span></div>
 <div class="wrap">
-  <header class="top">
-    <div class="brand"><span class="dot"></span><b>اختبار أنظمة المعلومات</b></div>
-    <div class="count" id="count">١٦ سؤال</div>
-  </header>
-  <div class="bar" id="barWrap"><i id="bar"><b class="bar-dot" aria-hidden="true"></b></i></div>
-
+  <div id="top"></div>
+  <div class="barwrap" id="barWrap">
+    <div class="barline"><span class="pctxt" id="pctxt">٠٪</span></div>
+    <div class="bar" id="barTrack"><i id="bar"><b class="bar-dot" aria-hidden="true"></b></i></div>
+  </div>
   <main id="screen"></main>
 </div>
-
 <script>
 (function(){
   "use strict";
@@ -297,11 +233,323 @@
   function pct(n){ return d(n) + "٪"; }
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 
-  var TF = ["صح", "خطأ"];
   var TFV = ["✓", "✘"];
   var KEYS = ["أ","ب","ج","د"];
-  var NAME_KEY = "alikhlf_quiz_name";
-  function storedName(){ try { return localStorage.getItem(NAME_KEY) || ""; } catch(e){ return ""; } }
+
+  var topEl    = document.getElementById("top");
+  var screenEl = document.getElementById("screen");
+  var barEl    = document.getElementById("bar");
+  var barTrack = document.getElementById("barTrack");
+  var pctEl    = document.getElementById("pctxt");
+  var idx = 0, score = 0, answered = false, answers = [];
+
+  // ---- حفظ الموقع والتنقل من الشريط ----
+  var PROG_KEY = "alikhlf_quiz_progress";
+  var seekEnabled = false, seeking = false, skipSave = false;
+  function saveProgress(){
+    if (skipSave) return;
+    try{ localStorage.setItem(PROG_KEY, JSON.stringify({ v:1, idx:idx, score:score, answers:answers })); }catch(e){}
+  }
+  function clearProgress(){ try{ localStorage.removeItem(PROG_KEY); }catch(e){} }
+  function restoreProgress(){
+    try{
+      var raw = localStorage.getItem(PROG_KEY);
+      if (!raw) return false;
+      var o = JSON.parse(raw);
+      if (!o || o.v !== 1) return false;
+      if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= QS.length) return false;
+      var a = o.answers || {}, arr = [];
+      for (var k in a){
+        if (!a.hasOwnProperty(k)) continue;
+        var i = +k, rec = a[k];
+        if (i >= 0 && i < QS.length && rec && typeof rec.pick === "number") arr[i] = { pick: rec.pick, ok: !!rec.ok };
+      }
+      idx = o.idx;
+      score = (typeof o.score === "number" && o.score >= 0 ? o.score : 0);
+      answers = arr;
+      return true;
+    }catch(e){ return false; }
+  }
+  function seekEnabledSet(on){
+    seekEnabled = on;
+    if (on) barTrack.classList.add("seek"); else barTrack.classList.remove("seek");
+  }
+  function barSeek(clientX){
+    if (!seekEnabled) return;
+    var r = barTrack.getBoundingClientRect();
+    if (!r.width) return;
+    var f = (r.right - clientX) / r.width;
+    if (f < 0) f = 0;
+    if (f > 1) f = 1;
+    var target = Math.floor(f * QS.length);
+    if (target > QS.length - 1) target = QS.length - 1;
+    if (target === idx) return;
+    idx = target;
+    skipSave = true;
+    renderQuestion();
+    skipSave = false;
+  }
+  barTrack.addEventListener("pointerdown", function(e){
+    if (!seekEnabled) return;
+    seeking = true;
+    if (barTrack.setPointerCapture){ try{ barTrack.setPointerCapture(e.pointerId); }catch(err){} }
+    barSeek(e.clientX);
+    e.preventDefault();
+  });
+  barTrack.addEventListener("pointermove", function(e){
+    if (!seeking) return;
+    barSeek(e.clientX);
+    e.preventDefault();
+  });
+  function endSeek(){
+    if (!seeking) return;
+    seeking = false;
+    saveProgress();
+  }
+  window.addEventListener("pointerup", endSeek);
+  window.addEventListener("pointercancel", endSeek);
+
+  function el(tag, cls, text){
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function setBar(f, showPct){
+    var p = Math.max(0, Math.min(100, Math.round(f * 100)));
+    barEl.style.width = p + "%";
+    if (showPct !== false) pctEl.textContent = pct(p);
+  }
+
+  // ---- الهيدر ----
+  function header(opts){
+    opts = opts || {};
+    topEl.innerHTML = "";
+    var row = el("div","top");
+
+    var side1 = el("div","hdrs");
+    if (opts.back){
+      var b = el("button","iconbtn","❮");
+      b.type = "button";
+      b.setAttribute("aria-label","السؤال السابق");
+      b.addEventListener("click", goPrev);
+      side1.appendChild(b);
+    } else if (opts.home){
+      var h = el("button","iconbtn","⌂");
+      h.type = "button";
+      h.setAttribute("aria-label","الرئيسية");
+      h.addEventListener("click", function(){ renderIntro(); window.scrollTo({top:0,behavior:"smooth"}); });
+      side1.appendChild(h);
+    }
+
+    var brand = el("div","brand");
+    brand.appendChild(el("span","dot","🎓"));
+    brand.appendChild(el("b",null,"اختبار أنظمة المعلومات"));
+
+    var side2 = el("div","hdrs");
+    var g = el("button","iconbtn","⚙");
+    g.type = "button";
+    g.setAttribute("aria-label","إعادة الاختبار");
+    g.addEventListener("click", function(){
+      if (confirm("تبدأ الاختبار من الأول؟ كل الإجابات الحالية هتتمسح.")){
+        clearProgress(); idx = 0; score = 0; answers = [];
+        renderIntro(); window.scrollTo({top:0,behavior:"smooth"});
+      }
+    });
+    side2.appendChild(g);
+
+    row.appendChild(side1); row.appendChild(brand); row.appendChild(side2);
+    topEl.appendChild(row);
+  }
+
+  function heroSVG(){
+    return '<svg viewBox="0 0 420 230" role="img" aria-label="أنظمة المعلومات">'
+    + '<defs>'
+    + '<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff3ff"/><stop offset="1" stop-color="#0ea5c9"/></linearGradient>'
+    + '<radialGradient id="gl" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#26e3d6" stop-opacity=".38"/><stop offset="1" stop-color="#26e3d6" stop-opacity="0"/></radialGradient>'
+    + '</defs>'
+    + '<ellipse cx="210" cy="112" rx="190" ry="104" fill="url(#gl)"/>'
+    + '<g fill="none" stroke="url(#lg)" stroke-width="1.2" opacity=".5">'
+    + '<path d="M8 66h44v-30h34"/><path d="M412 84h-40v-26h-30"/><path d="M14 176h48v-34h30"/><path d="M406 182h-46v-30h-26"/>'
+    + '</g>'
+    + '<g fill="none" stroke="url(#lg)" stroke-width="2" opacity=".9">'
+    + '<rect x="118" y="54" width="184" height="112" rx="12" fill="#08222e"/>'
+    + '<rect x="130" y="66" width="160" height="88" rx="7" fill="#04202a"/>'
+    + '<path d="M96 166h228l14 18H82z" fill="#0b2f3d"/>'
+    + '</g>'
+    + '<g fill="url(#lg)" opacity=".85">'
+    + '<rect x="142" y="80" width="52" height="7" rx="3.5"/><rect x="142" y="96" width="86" height="7" rx="3.5"/>'
+    + '<rect x="142" y="112" width="66" height="7" rx="3.5"/><rect x="142" y="128" width="40" height="7" rx="3.5"/>'
+    + '<rect x="236" y="80" width="42" height="55" rx="6" opacity=".55"/>'
+    + '</g>'
+    + '<g opacity=".9">'
+    + '<rect x="52" y="86" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="72" y="113" text-anchor="middle" font-size="18" fill="#7ff3ff">▤</text>'
+    + '<rect x="330" y="60" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="350" y="87" text-anchor="middle" font-size="18" fill="#7ff3ff">⚙</text>'
+    + '<rect x="330" y="132" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="350" y="159" text-anchor="middle" font-size="18" fill="#7ff3ff">▦</text>'
+    + '<rect x="52" y="140" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="72" y="167" text-anchor="middle" font-size="18" fill="#7ff3ff">◈</text>'
+    + '</g>'
+    + '</svg>';
+  }
+
+  function renderIntro(){
+    seekEnabledSet(false);
+    setBar(0, false);
+    pctEl.textContent = "٠٪";
+    header({});
+    screenEl.innerHTML = "";
+
+    var card = el("section","card intro");
+    var hero = el("div","hero");
+    hero.innerHTML = heroSVG();
+    card.appendChild(hero);
+
+    var pad = el("div","pad");
+    pad.appendChild(el("h1","h-title","اختبار أنظمة المعلومات"));
+    var en = el("p","en","Information Systems");
+    en.setAttribute("dir","ltr");
+    pad.appendChild(en);
+
+    var stats = el("div","stats");
+    function stat(icon, lbl, val){
+      var s = el("div","stat");
+      var l = el("div","lbl");
+      l.appendChild(document.createTextNode(icon + " " + lbl));
+      s.appendChild(l);
+      s.appendChild(el("div","val", val));
+      return s;
+    }
+    stats.appendChild(stat("❓","عدد الأسئلة", d(QS.length) + " سؤال"));
+    stats.appendChild(stat("⏱","الوقت المخصص", "غير محدد"));
+    stats.appendChild(stat("🏆","الدرجة النهائية", "١٠٠ درجة"));
+    pad.appendChild(stats);
+
+    var b = el("button","btn","ابدأ الاختبار ▶");
+    b.type = "button";
+    b.addEventListener("click", function(){
+      idx = 0; score = 0; answers = [];
+      renderQuestion();
+      window.scrollTo({top:0,behavior:"smooth"});
+    });
+    pad.appendChild(b);
+    pad.appendChild(el("p","bye","بالتوفيق والنجاح"));
+    card.appendChild(pad);
+    screenEl.appendChild(card);
+  }
+
+  function renderQuestion(){
+    answered = false;
+    var item = QS[idx];
+    header({ back: idx > 0 });
+    setBar(idx / QS.length);
+    screenEl.innerHTML = "";
+
+    var card = el("section","card");
+    card.appendChild(el("div","qpill","السؤال " + d(idx+1) + " من " + d(QS.length)));
+
+    var h = el("h1","q-text");
+    h.appendChild(el("span","num", d(idx+1)));
+    h.appendChild(document.createTextNode(item.q));
+    if (item.imp) h.appendChild(el("span","imp-badge","مهم"));
+    card.appendChild(h);
+
+    var list = el("ul","opts");
+    item.o.forEach(function(txt, i){
+      var li = el("li");
+      var btn = el("button","opt");
+      btn.type = "button";
+      btn.appendChild(el("span","key", KEYS[i]));
+      btn.appendChild(el("span","txt", txt));
+      btn.appendChild(el("span","mark",""));
+      btn.addEventListener("click", function(){ choose(i); });
+      li.appendChild(btn);
+      list.appendChild(li);
+    });
+    card.appendChild(list);
+
+    var fb = el("div","fb");
+    fb.id = "fb";
+    fb.setAttribute("aria-live","polite");
+    card.appendChild(fb);
+
+    var actions = el("div","actions");
+    var prev = el("button","btn ghost","❮ السابق");
+    prev.type = "button";
+    prev.disabled = idx === 0;
+    prev.addEventListener("click", goPrev);
+    actions.appendChild(prev);
+
+    var next = el("button","btn", idx === QS.length - 1 ? "اعرض النتيجة" : "التالي ❯");
+    next.type = "button";
+    next.id = "next";
+    next.disabled = true;
+    next.addEventListener("click", goNext);
+    actions.appendChild(next);
+    card.appendChild(actions);
+
+    screenEl.appendChild(card);
+    seekEnabledSet(true);
+    var rec = answers[idx];
+    if (rec){ answered = true; applyAnswer(rec.pick, false); }
+    saveProgress();
+  }
+
+  function goPrev(){
+    if (idx === 0) return;
+    idx--;
+    renderQuestion();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+
+  function applyAnswer(i, focusNext){
+    var item = QS[idx];
+    var opts = screenEl.querySelectorAll(".opt");
+    var fb = document.getElementById("fb");
+
+    for (var k = 0; k < opts.length; k++){
+      opts[k].classList.add("locked");
+      opts[k].disabled = true;
+      if (k !== i && k !== item.a) opts[k].classList.add("dim");
+    }
+    opts[item.a].classList.add("correct");
+    opts[item.a].querySelector(".mark").textContent = "✓";
+
+    if (i === item.a){
+      fb.innerHTML = '<div class="fbx good"><div class="row"><b>✓</b><span>إجابة صحيحة</span></div></div>';
+    } else {
+      opts[i].classList.add("wrong");
+      opts[i].querySelector(".mark").textContent = "✗";
+      fb.innerHTML = '<div class="fbx bad">'
+        + '<div class="row"><b>✗</b><span>إجابة غير صحيحة</span></div>'
+        + '<div class="row"><b>✓</b><span>الإجابة الصحيحة: ' + KEYS[item.a] + ') ' + esc(item.o[item.a]) + '</span></div>'
+        + '</div>';
+    }
+
+    var nx = document.getElementById("next");
+    if (nx){ nx.disabled = false; if (focusNext) nx.focus({preventScroll:true}); }
+  }
+
+  function choose(i){
+    if (answered) return;
+    answered = true;
+    var item = QS[idx];
+    answers[idx] = { pick: i, ok: (i === item.a) };
+    if (i === item.a) score += PER;
+    applyAnswer(i, true);
+    saveProgress();
+  }
+
+  function goNext(){
+    if (idx === QS.length - 1){ renderResult(); return; }
+    idx++;
+    if (TF_START > 0 && idx === TF_START){ renderTransition(); return; }
+    renderQuestion();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
 
   var MCQ = [
     { q:"أي نظام يركز بصورة أساسية على إدارة موارد وعمليات المؤسسة المتكاملة؟", o:["ERP", "SCM", "BPM", "CRM"], a:0 },
@@ -598,268 +846,62 @@
     if (QS[t0].tf){ TF_START = t0; break; }
   }
 
-  var screenEl = document.getElementById("screen");
-  var countEl  = document.getElementById("count");
-  var barEl    = document.getElementById("bar");
-  var barWrap  = document.getElementById("barWrap");
-  var idx = 0, score = 0, answered = false, answers = [];
-
-  // ---- حفظ الموقع والتنقل من الشريط ----
-  var PROG_KEY = "alikhlf_quiz_progress";
-  var seekEnabled = false, seeking = false, skipSave = false;
-  function saveProgress(){
-    if (skipSave) return;
-    try{
-      localStorage.setItem(PROG_KEY, JSON.stringify({ v:1, idx:idx, score:score, answers:answers }));
-    }catch(e){}
-  }
-  function clearProgress(){ try{ localStorage.removeItem(PROG_KEY); }catch(e){} }
-  function restoreProgress(){
-    try{
-      var raw = localStorage.getItem(PROG_KEY);
-      if (!raw) return false;
-      var o = JSON.parse(raw);
-      if (!o || o.v !== 1) return false;
-      if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= QS.length) return false;
-      var a = o.answers || {}, arr = [];
-      for (var k in a){
-        if (!a.hasOwnProperty(k)) continue;
-        var i = +k, rec = a[k];
-        if (i >= 0 && i < QS.length && rec && typeof rec.pick === "number") arr[i] = { pick: rec.pick, ok: !!rec.ok };
-      }
-      idx = o.idx;
-      score = (typeof o.score === "number" && o.score >= 0 ? o.score : 0);
-      answers = arr;
-      return true;
-    }catch(e){ return false; }
-  }
-  function seekEnabledSet(on){
-    seekEnabled = on;
-    if (on) barWrap.classList.add("seek"); else barWrap.classList.remove("seek");
-  }
-  function barSeek(clientX){
-    if (!seekEnabled) return;
-    var r = barWrap.getBoundingClientRect();
-    if (!r.width) return;
-    var f = (r.right - clientX) / r.width;   // الصفحة RTL: الشريط بيتملى من اليمين
-    if (f < 0) f = 0;
-    if (f > 1) f = 1;
-    var target = Math.floor(f * QS.length);
-    if (target > QS.length - 1) target = QS.length - 1;
-    if (target === idx) return;
-    idx = target;
-    skipSave = true;
-    renderQuestion();
-    skipSave = false;
-  }
-  barWrap.addEventListener("pointerdown", function(e){
-    if (!seekEnabled) return;
-    seeking = true;
-    if (barWrap.setPointerCapture){ try{ barWrap.setPointerCapture(e.pointerId); }catch(err){} }
-    barSeek(e.clientX);
-    e.preventDefault();
-  });
-  barWrap.addEventListener("pointermove", function(e){
-    if (!seeking) return;
-    barSeek(e.clientX);
-    e.preventDefault();
-  });
-  function endSeek(){
-    if (!seeking) return;
-    seeking = false;
-    saveProgress();
-  }
-  window.addEventListener("pointerup", endSeek);
-  window.addEventListener("pointercancel", endSeek);
-
-  function el(tag, cls, text){
-    var e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text != null) e.textContent = text;
-    return e;
-  }
-  function showChrome(on){
-    countEl.style.display = on ? "" : "none";
-  }
-
-  function wmcard(){
-    var w = el("div","wmcard");
-    w.setAttribute("aria-hidden","true");
-    w.appendChild(el("span", null, "Alikhlf"));
-    return w;
-  }
-
-  function renderIntro(){
-    seekEnabledSet(false);
-    barEl.style.width = "0%";
-
-    screenEl.innerHTML = "";
-    var card = el("section","card intro");
-    card.appendChild(wmcard());
-    showChrome(true);
-    countEl.textContent = d(QS.length) + " سؤال";
-    card.appendChild(el("h2", null, "مادة أنظمة المعلومات"));
-    var en = el("p","en","Information Systems");
-    en.setAttribute("dir","ltr");
-    card.appendChild(en);
-
-    var actions = el("div","actions");
-    var b = el("button","btn", "ابدأ");
-    b.type = "button";
-    b.addEventListener("click", function(){
-      idx = 0; score = 0; answers = [];
-      renderQuestion();
-      window.scrollTo({top:0,behavior:"smooth"});
-    });
-    actions.appendChild(b);
-    card.appendChild(actions);
-    screenEl.appendChild(card);
-  }
-
-  function renderQuestion(){
-    answered = false;
-    var item = QS[idx];
-
-    showChrome(true);
-    countEl.textContent = "السؤال " + d(idx+1) + " من " + d(QS.length);
-    barEl.style.width = (idx / QS.length * 100) + "%";
-
-    screenEl.innerHTML = "";
-    var card = el("section","card");
-    card.appendChild(wmcard());
-
-    var h = el("h1","q-text");
-    h.appendChild(el("span","num", d(idx+1) + "."));
-    h.appendChild(document.createTextNode(item.q));
-    if (item.imp) h.appendChild(el("span","imp-badge","مهم"));
-    card.appendChild(h);
-
-    var list = el("ul","opts");
-    item.o.forEach(function(txt, i){
-      var li = el("li");
-      var b = el("button","opt");
-      b.type = "button";
-      b.appendChild(el("span","key", KEYS[i]));
-      b.appendChild(el("span","txt", txt));
-      b.appendChild(el("span","mark",""));
-      b.addEventListener("click", function(){ choose(i); });
-      li.appendChild(b);
-      list.appendChild(li);
-    });
-    card.appendChild(list);
-
-    var fb = el("div","fb");
-    fb.id = "fb";
-    fb.setAttribute("aria-live","polite");
-    card.appendChild(fb);
-
-    var actions = el("div","actions");
-    var next = el("button","btn", idx === QS.length - 1 ? "اعرض النتيجة" : "التالي");
-    next.type = "button";
-    next.id = "next";
-    next.disabled = true;
-    next.addEventListener("click", goNext);
-    actions.appendChild(next);
-    card.appendChild(actions);
-
-    screenEl.appendChild(card);
-    seekEnabledSet(true);
-    var rec = answers[idx];
-    if (rec){ answered = true; applyAnswer(rec.pick, false); }
-    saveProgress();
-  }
-
-  function applyAnswer(i, focusNext){
-    var item = QS[idx];
-    var opts = screenEl.querySelectorAll(".opt");
-    var fb = document.getElementById("fb");
-
-    for (var k = 0; k < opts.length; k++){
-      opts[k].classList.add("locked");
-      opts[k].disabled = true;
-    }
-    opts[item.a].classList.add("is-right");
-    opts[item.a].querySelector(".mark").textContent = "✓";
-
-    if (i === item.a){
-      fb.className = "fb show ok";
-      fb.innerHTML = "<b>إجابة صحيحة</b> · +٢";
-    } else {
-      opts[i].classList.add("is-wrong");
-      opts[i].querySelector(".mark").textContent = "✗";
-      fb.className = "fb show no";
-      fb.innerHTML = "<b>إجابة غير صحيحة</b> · الإجابة الصحيحة: " + KEYS[item.a] + ") " + esc(item.o[item.a]);
-    }
-
-    var nx = document.getElementById("next");
-    nx.disabled = false;
-    if (focusNext) nx.focus({preventScroll:true});
-  }
-
-  function choose(i){
-    if (answered) return;
-    answered = true;
-    var item = QS[idx];
-    answers[idx] = { pick: i, ok: (i === item.a) };
-    if (i === item.a) score += PER;
-    applyAnswer(i, true);
-    saveProgress();
-  }
-
-  function goNext(){
-    if (idx === QS.length - 1){ renderResult(); return; }
-    idx++;
-    if (TF_START > 0 && idx === TF_START){ renderTransition(); return; }
-    renderQuestion();
-    window.scrollTo({top:0,behavior:"smooth"});
-  }
 
   function renderTransition(){
     seekEnabledSet(false);
-    showChrome(false);
-    barEl.style.width = (TF_START / QS.length * 100) + "%";
-
+    header({});
+    setBar(TF_START / QS.length);
     screenEl.innerHTML = "";
-    var card = el("section","card intro");
-    card.appendChild(wmcard());
-    card.appendChild(el("h2", null, "يلا ندخل على القسم التاني"));
 
-    var actions = el("div","actions");
-    var b = el("button","btn", "يلا بينا");
+    var card = el("section","card intro");
+    var pad = el("div","pad");
+    pad.appendChild(el("h2","h-title","يلا ندخل على القسم التاني"));
+    var p = el("p","en","أسئلة الصح والخطأ");
+    p.setAttribute("dir","rtl");
+    pad.appendChild(p);
+    var b = el("button","btn","يلا بينا ▶");
     b.type = "button";
     b.addEventListener("click", function(){
       renderQuestion();
       window.scrollTo({top:0,behavior:"smooth"});
     });
-    actions.appendChild(b);
-    card.appendChild(actions);
+    pad.appendChild(b);
+    card.appendChild(pad);
     screenEl.appendChild(card);
   }
 
   function ansLabel(item, i){
-    if (item.tf) return (i === 0 ? "صح" : "خطأ");
+    if (item.tf) return (i === 0 ? "صح ✓" : "خطأ ✘");
     return KEYS[i] + ") " + item.o[i];
   }
 
   function rvItem(n, item, rec){
     var li = el("li", "rv-item " + (rec.ok ? "ok" : "no"));
-    var q = el("div", "rv-q");
-    q.appendChild(el("span", "num", d(n) + "."));
-    q.appendChild(document.createTextNode(item.q));
-    if (item.imp) q.appendChild(el("span","imp-badge","مهم"));
-    li.appendChild(q);
+    var head = el("button","rv-head");
+    head.type = "button";
+    head.appendChild(el("span","rv-ico", rec.ok ? "✓" : "✗"));
 
+    var qwrap = el("div","rv-q");
+    qwrap.appendChild(document.createTextNode("السؤال " + d(n) + ": " + item.q));
+    if (item.imp) qwrap.appendChild(el("span","imp-badge","مهم"));
+    head.appendChild(qwrap);
+    head.appendChild(el("span","chev","▾"));
+    li.appendChild(head);
+
+    var body = el("div","rv-body");
     if (!rec.ok){
-      var bad = el("div", "rv-line bad");
-      bad.appendChild(el("b", null, "✗"));
-      bad.appendChild(el("span", null, "إجابتك: " + ansLabel(item, rec.pick)));
-      li.appendChild(bad);
+      var bad = el("div","rv-line bad");
+      bad.appendChild(el("b",null,"✗"));
+      bad.appendChild(el("span",null,"إجابتك: " + ansLabel(item, rec.pick)));
+      body.appendChild(bad);
     }
+    var good = el("div","rv-line good");
+    good.appendChild(el("b",null,"✓"));
+    good.appendChild(el("span",null,(rec.ok ? "إجابتك: " : "الإجابة الصحيحة: ") + ansLabel(item, item.a)));
+    body.appendChild(good);
+    li.appendChild(body);
 
-    var good = el("div", "rv-line good");
-    good.appendChild(el("b", null, "✓"));
-    good.appendChild(el("span", null, (rec.ok ? "إجابتك: " : "الصح: ") + ansLabel(item, item.a)));
-    li.appendChild(good);
+    head.addEventListener("click", function(){ li.classList.toggle("open"); });
     return li;
   }
 
@@ -870,92 +912,134 @@
       if (answers[i].ok) right.push(i); else wrong.push(i);
     }
 
-    var card = el("section", "card review");
-    card.appendChild(el("h2", "rv-h", "مراجعة إجاباتك"));
+    var card = el("section","card review");
+    var h = el("h2","rv-h");
+    h.appendChild(el("span",null,"☰"));
+    h.appendChild(el("span",null,"مراجعة الإجابات"));
+    card.appendChild(h);
 
-    var sum = el("div", "rv-sum");
-    sum.appendChild(el("span", "rv-pill ok", "✓ صح: " + d(right.length)));
-    sum.appendChild(el("span", "rv-pill no", "✗ غلط: " + d(wrong.length)));
+    var sum = el("div","rv-sum");
+    sum.appendChild(el("span","rv-pill ok","✓ صح: " + d(right.length)));
+    sum.appendChild(el("span","rv-pill no","✗ غلط: " + d(wrong.length)));
     card.appendChild(sum);
 
-    var h1 = el("h3", "rv-t no");
-    h1.appendChild(document.createTextNode("الأسئلة اللي حليتها غلط"));
-    h1.appendChild(el("span", "n", "(" + d(wrong.length) + ")"));
-    card.appendChild(h1);
-
-    if (!wrong.length){
-      card.appendChild(el("p", "rv-empty", "مفيش ولا سؤال غلط، كل إجاباتك صح."));
+    if (!wrong.length && !right.length){
+      card.appendChild(el("p","rv-empty","لسه مفيش أسئلة اتجاوبت."));
     } else {
-      var ol1 = el("ol", "rv-list");
-      wrong.forEach(function(k){ ol1.appendChild(rvItem(k + 1, QS[k], answers[k])); });
-      card.appendChild(ol1);
+      if (wrong.length){
+        var h1 = el("h3","rv-t no");
+        h1.appendChild(document.createTextNode("الأسئلة اللي حليتها غلط"));
+        h1.appendChild(el("span","n","(" + d(wrong.length) + ")"));
+        card.appendChild(h1);
+        var ol1 = el("ol","rv-list");
+        wrong.forEach(function(k){ ol1.appendChild(rvItem(k + 1, QS[k], answers[k])); });
+        card.appendChild(ol1);
+      }
+      if (right.length){
+        var h2 = el("h3","rv-t ok");
+        h2.appendChild(document.createTextNode("الأسئلة اللي حليتها صح"));
+        h2.appendChild(el("span","n","(" + d(right.length) + ")"));
+        card.appendChild(h2);
+        var ol2 = el("ol","rv-list");
+        right.forEach(function(k){ ol2.appendChild(rvItem(k + 1, QS[k], answers[k])); });
+        card.appendChild(ol2);
+      }
     }
 
-    var h2 = el("h3", "rv-t ok");
-    h2.appendChild(document.createTextNode("الأسئلة اللي حليتها صح"));
-    h2.appendChild(el("span", "n", "(" + d(right.length) + ")"));
-    card.appendChild(h2);
-
-    if (!right.length){
-      card.appendChild(el("p", "rv-empty", "مفيش ولا سؤال صح."));
-    } else {
-      var openTxt  = "اعرض الأسئلة الصح (" + d(right.length) + ")";
-      var closeTxt = "اخفي الأسئلة الصح (" + d(right.length) + ")";
-      var toggle = el("button", "rv-toggle", openTxt);
-      toggle.type = "button";
-      var body = el("div", "rv-body");
-      body.hidden = true;
-      var ol2 = el("ol", "rv-list");
-      right.forEach(function(k){ ol2.appendChild(rvItem(k + 1, QS[k], answers[k])); });
-      body.appendChild(ol2);
-      toggle.addEventListener("click", function(){
-        var wasOpen = !body.hidden;
-        body.hidden = wasOpen;
-        toggle.textContent = wasOpen ? openTxt : closeTxt;
-      });
-      card.appendChild(toggle);
-      card.appendChild(body);
-    }
-
+    var back = el("button","rv-toggle","↺ العودة للاختبار");
+    back.type = "button";
+    back.addEventListener("click", function(){
+      clearProgress(); idx = 0; score = 0; answers = [];
+      renderIntro();
+      window.scrollTo({top:0,behavior:"smooth"});
+    });
+    card.appendChild(back);
     return card;
+  }
+
+  function shareResult(p, correctCount, answeredCount){
+    var url = location.href.split("?")[0];
+    var text = "نتيجتي في اختبار أنظمة المعلومات: " + pct(p) + " (" + d(correctCount) + " صح من " + d(answeredCount) + ")";
+    if (navigator.share){
+      navigator.share({ title:"اختبار أنظمة المعلومات", text:text, url:url }).catch(function(){});
+      return;
+    }
+    var done = function(){
+      var t = document.createElement("div");
+      t.className = "fbx good";
+      t.style.marginTop = "10px";
+      t.textContent = "اتنقل اللينك، ابعته لأصحابك ✓";
+      var btn = document.getElementById("shareBtn");
+      if (btn && btn.parentNode) btn.parentNode.parentNode.appendChild(t);
+      setTimeout(function(){ if (t.parentNode) t.parentNode.removeChild(t); }, 2500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text + " " + url).then(done, function(){ prompt("انسخ اللينك:", url); });
+    } else {
+      prompt("انسخ اللينك:", url);
+    }
   }
 
   function renderResult(){
     seekEnabledSet(false);
     clearProgress();
-    barEl.style.width = "100%";
-    showChrome(true);
-    countEl.textContent = "النتيجة";
+    setBar(1);
+    header({ home: true });
+    screenEl.innerHTML = "";
 
     // النتيجة بتتحسب على الأسئلة اللي اتجاوبت بس
     var answeredCount = 0, correctCount = 0, qi;
     for (qi = 0; qi < QS.length; qi++){
       if (answers[qi]){ answeredCount++; if (answers[qi].ok) correctCount++; }
     }
+    var wrongCount = answeredCount - correctCount;
     var p = answeredCount ? Math.round(correctCount / answeredCount * 100) : 0;
-    var msg;
-    if (!answeredCount) msg = "لسه مفيش أسئلة اتجاوبت.";
-    else if (p === 100) msg = "ممتاز! كل الإجابات صح.";
-    else if (p >= 80) msg = "ممتاز! نتيجة عالية جدًا.";
-    else if (p >= 60) msg = "جيد، محتاج مراجعة بسيطة.";
-    else if (p >= 40) msg = "محتاج مراجعة تانية للموضوع.";
-    else              msg = "راجع الموضوع من الأول وبعدين جرّب تاني.";
+    var msg, sub;
+    if (!answeredCount){ msg = "لسه مفيش أسئلة اتجاوبت."; sub = "ابدأ الاختبار الأول."; }
+    else if (p === 100){ msg = "أداء ممتاز ★"; sub = "كل إجاباتك صح، كمل كده!"; }
+    else if (p >= 80){ msg = "أداء ممتاز ★"; sub = "نتيجة عالية جدًا، راجع الغلط بس."; }
+    else if (p >= 60){ msg = "أداء جيد ★"; sub = "مستواك جيد ولكن يمكنك تحقيق أفضل!"; }
+    else if (p >= 40){ msg = "محتاج مراجعة ★"; sub = "راجع الموضوع تاني وجرّب من جديد."; }
+    else { msg = "ابدأ من الأول ★"; sub = "راجع الموضوع من الأول وبعدين جرّب تاني."; }
 
-    screenEl.innerHTML = "";
     var card = el("section","card result");
-    card.appendChild(wmcard());
+    var rh = el("div","rh");
+    rh.appendChild(el("span",null,"🏆"));
+    rh.appendChild(el("span",null,"نتيجة الاختبار"));
+    card.appendChild(rh);
+
     var ring = el("div","ring");
     ring.style.setProperty("--p", p);
     var rin = el("div","ringin");
     rin.appendChild(el("span","pctv", pct(p)));
     ring.appendChild(rin);
     card.appendChild(ring);
-    card.appendChild(el("p","scoreline", d(correctCount) + " / " + d(answeredCount)));
-    card.appendChild(el("p","msg", "جاوبت " + d(answeredCount) + " من " + d(QS.length) + " سؤال"));
-    card.appendChild(el("p","msg", msg));
+
+    card.appendChild(el("p","scoreline","جاوبت بـ " + d(correctCount) + " من " + d(answeredCount) + " سؤال"));
+
+    var row = el("div","statrow");
+    var okBox = el("div","rstat ok");
+    var okL = el("div");
+    okL.appendChild(el("div","n", d(correctCount)));
+    okL.appendChild(el("div","t","إجابات صحيحة"));
+    okBox.appendChild(okL);
+    okBox.appendChild(el("span",null,"✓"));
+    row.appendChild(okBox);
+    var noBox = el("div","rstat no");
+    var noL = el("div");
+    noL.appendChild(el("div","n", d(wrongCount)));
+    noL.appendChild(el("div","t","إجابات خاطئة"));
+    noBox.appendChild(noL);
+    noBox.appendChild(el("span",null,"✗"));
+    row.appendChild(noBox);
+    card.appendChild(row);
+
+    var ev = el("div","eval", msg);
+    ev.appendChild(el("span","sub", sub));
+    card.appendChild(ev);
 
     var actions = el("div","actions");
-    var again = el("button","btn ghost","أعد الاختبار");
+    var again = el("button","btn ghost","↻ إعادة الاختبار");
     again.type = "button";
     again.addEventListener("click", function(){
       idx = 0; score = 0; answers = [];
@@ -963,9 +1047,15 @@
       window.scrollTo({top:0,behavior:"smooth"});
     });
     actions.appendChild(again);
+    var share = el("button","btn","➦ مشاركة النتيجة");
+    share.type = "button";
+    share.id = "shareBtn";
+    share.addEventListener("click", function(){ shareResult(p, correctCount, answeredCount); });
+    actions.appendChild(share);
     card.appendChild(actions);
-    card.appendChild(el("p","bye", "بالتوفيق للجميع"));
-    card.appendChild(el("p","bye-name", "𝓐𝓵𝓲"));
+
+    card.appendChild(el("p","bye","بالتوفيق للجميع"));
+    card.appendChild(el("p","bye-name","𝓐𝓵𝓲"));
     screenEl.appendChild(card);
     screenEl.appendChild(renderReview());
   }
@@ -979,7 +1069,3 @@
 </script>
 </body>
 </html>
-
-
-
-
