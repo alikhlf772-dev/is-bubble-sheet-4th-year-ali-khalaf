@@ -22,7 +22,7 @@
 <style>
   :root{
     --bg0:#03101a; --bg1:#061c28; --bg2:#082532;
-    --card:rgba(10,30,42,.86); --card2:rgba(7,22,32,.93);
+    --card:rgba(10,30,42,.95); --card2:rgba(7,22,32,.97);
     --line:rgba(64,220,235,.16); --line2:rgba(64,220,235,.30);
     --ink:#eaf7fb; --muted:#8fb4c6;
     --cyan:#26e3d6; --cyan2:#0ea5c9; --cyan3:#7ff3ff;
@@ -44,7 +44,7 @@
   }
   /* ---- علامة مائية ---- */
   .wm{position:fixed;inset:0;z-index:0;pointer-events:none;display:flex;flex-direction:column;
-      align-items:center;justify-content:center;gap:2vh;opacity:.10;user-select:none}
+      align-items:center;justify-content:flex-end;gap:2vh;padding-bottom:7vh;opacity:.13;user-select:none}
   .wm span{font-weight:900;letter-spacing:2px;color:#bff4ff;line-height:1}
   .wm span:nth-child(1){font-size:clamp(54px,17vw,150px)}
   .wm span:nth-child(2){font-size:clamp(38px,12vw,110px);font-family:Georgia,serif;letter-spacing:6px}
@@ -99,6 +99,8 @@
     box-shadow:0 14px 30px -14px rgba(38,227,214,.85), inset 0 1px 0 rgba(255,255,255,.5);
     display:inline-flex;align-items:center;justify-content:center;gap:9px}
   .btn:active{transform:translateY(1px)}
+  .btn:focus{outline:none}
+  .btn:focus-visible{outline:2px solid var(--cyan3);outline-offset:2px}
   .btn:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
   .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}
   .bye{margin:16px 0 2px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:10px;justify-content:center}
@@ -988,7 +990,7 @@
   function renderResult(){
     seekEnabledSet(false);
     clearProgress();
-    document.getElementById("barWrap").classList.remove("nobar");
+    document.getElementById("barWrap").classList.add("nobar");
     setBar(1);
     header({ home: true });
     screenEl.innerHTML = "";
