@@ -418,19 +418,6 @@
     en.setAttribute("dir","ltr");
     pad.appendChild(en);
 
-    var stats = el("div","stats");
-    function stat(icon, lbl, val){
-      var s = el("div","stat");
-      var l = el("div","lbl");
-      l.appendChild(document.createTextNode(icon + " " + lbl));
-      s.appendChild(l);
-      s.appendChild(el("div","val", val));
-      return s;
-    }
-    stats.appendChild(stat("❓","عدد الأسئلة", d(QS.length) + " سؤال"));
-    stats.appendChild(stat("⏱","الوقت المخصص", "غير محدد"));
-    stats.appendChild(stat("🏆","الدرجة النهائية", "١٠٠ درجة"));
-    pad.appendChild(stats);
 
     var b = el("button","btn","ابدأ الاختبار ▶");
     b.type = "button";
@@ -1077,3 +1064,4 @@
 </script>
 </body>
 </html>
+
