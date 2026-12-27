@@ -575,7 +575,7 @@
 
   // flat list: كل أسئلة الاختيار المتعدد الأول، وبعدها كل أسئلة الصح/غلط
   var QS = [];
-  MCQ.forEach(function(q){ QS.push({ q:q.q, o:q.o, a:q.a, tf:false }); });
+  MCQ.forEach(function(q){ QS.push({ q:q.q, o:q.o, a:q.a, tf:false, imp:!!q.imp }); });
   TFQ.forEach(function(q){ QS.push({ q:q.q, o:TFV, a:q.a, tf:true }); });
   var TOTAL = QS.length * PER;
 
