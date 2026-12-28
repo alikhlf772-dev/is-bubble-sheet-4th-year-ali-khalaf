@@ -273,7 +273,10 @@
       var o = JSON.parse(raw);
       if (!o || o.v !== 1) return null;
       if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= QS.length) return null;
-      return { idx: o.idx, score: (typeof o.score === "number" && o.score >= 0 ? o.score : 0), answersRaw: o.answers || {} };
+      var rawA = o.answers || {}, hasAns = false;
+      for (var kk in rawA){ if (rawA.hasOwnProperty(kk)){ hasAns = true; break; } }
+      if (o.idx === 0 && !hasAns) return null;
+      return { idx: o.idx, score: (typeof o.score === "number" && o.score >= 0 ? o.score : 0), answersRaw: rawA };
     }catch(e){ return null; }
   }
   function restoreProgress(){
