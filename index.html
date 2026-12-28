@@ -360,16 +360,18 @@
     brand.appendChild(el("b",null,"اختبار أنظمة المعلومات"));
 
     var side2 = el("div","hdrs");
-    var g = el("button","iconbtn","⚙");
-    g.type = "button";
-    g.setAttribute("aria-label","إعادة الاختبار");
-    g.addEventListener("click", function(){
-      if (confirm("تبدأ الاختبار من الأول؟ كل الإجابات الحالية هتتمسح.")){
-        clearProgress(); idx = 0; score = 0; answers = [];
-        renderIntro(); window.scrollTo({top:0,behavior:"smooth"});
-      }
-    });
-    side2.appendChild(g);
+    if (!opts.hideGear){
+      var g = el("button","iconbtn","⚙");
+      g.type = "button";
+      g.setAttribute("aria-label","إعادة الاختبار");
+      g.addEventListener("click", function(){
+        if (confirm("تبدأ الاختبار من الأول؟ كل الإجابات الحالية هتتمسح.")){
+          clearProgress(); idx = 0; score = 0; answers = [];
+          renderIntro(); window.scrollTo({top:0,behavior:"smooth"});
+        }
+      });
+      side2.appendChild(g);
+    }
 
     row.appendChild(side1); row.appendChild(brand); row.appendChild(side2);
     topEl.appendChild(row);
@@ -413,7 +415,7 @@
     setBar(0, false);
     pctEl.textContent = "٠٪";
     document.getElementById("barWrap").classList.add("nobar");
-    header({});
+    header({hideGear:true});
     screenEl.innerHTML = "";
 
     var card = el("section","card intro");
@@ -840,6 +842,33 @@
   // flat list: كل أسئلة الاختيار المتعدد الأول، وبعدها كل أسئلة الصح/غلط
   var QS = [];
   MCQ.forEach(function(q){ QS.push({ q:q.q, o:q.o, a:q.a, tf:false, imp:!!q.imp }); });
+
+  // خلط الاختيارات: ترتيب ثابت لكل سؤال (نفس الترتيب كل مرة) عشان الحفظ والتقييم والمراجعة تفضل مظبوطة
+  function seedOf(str){
+    var h = 2166136261;
+    for (var si = 0; si < str.length; si++){ h ^= str.charCodeAt(si); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function rngOf(seed){
+    var a = seed;
+    return function(){
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  QS.forEach(function(q){
+    if (q.tf) return;
+    var rnd = rngOf(seedOf(q.q));
+    var order = q.o.map(function(_, i){ return i; });
+    for (var i = order.length - 1; i > 0; i--){
+      var j = Math.floor(rnd() * (i + 1));
+      var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+    }
+    q.a = order.indexOf(q.a);
+    q.o = order.map(function(k){ return q.o[k]; });
+  });
   TFQ.forEach(function(q){ QS.push({ q:q.q, o:TFV, a:q.a, tf:true }); });
   var TOTAL = QS.length * PER;
 
@@ -1075,6 +1104,7 @@
 </script>
 </body>
 </html>
+
 
 
 
