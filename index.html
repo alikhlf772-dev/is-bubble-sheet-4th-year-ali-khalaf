@@ -112,6 +112,8 @@
     background:linear-gradient(135deg,var(--cyan3),var(--cyan) 55%,var(--cyan2));
     -webkit-background-clip:text;background-clip:text;color:transparent;
     filter:drop-shadow(0 2px 8px rgba(38,227,214,.22))}
+  .intro .resume-note{margin:2px 0 12px;font-size:13.5px;font-weight:800;color:var(--muted)}
+  .intro .btn + .btn{margin-top:10px}
 
   /* ---- السؤال ---- */
   .qpill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--cyan3);
@@ -264,24 +266,29 @@
     try{ localStorage.setItem(PROG_KEY, JSON.stringify({ v:1, idx:idx, score:score, answers:answers })); }catch(e){}
   }
   function clearProgress(){ try{ localStorage.removeItem(PROG_KEY); }catch(e){} }
-  function restoreProgress(){
+  function readSaved(){
     try{
       var raw = localStorage.getItem(PROG_KEY);
-      if (!raw) return false;
+      if (!raw) return null;
       var o = JSON.parse(raw);
-      if (!o || o.v !== 1) return false;
-      if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= QS.length) return false;
-      var a = o.answers || {}, arr = [];
-      for (var k in a){
-        if (!a.hasOwnProperty(k)) continue;
-        var i = +k, rec = a[k];
-        if (i >= 0 && i < QS.length && rec && typeof rec.pick === "number") arr[i] = { pick: rec.pick, ok: !!rec.ok };
-      }
-      idx = o.idx;
-      score = (typeof o.score === "number" && o.score >= 0 ? o.score : 0);
-      answers = arr;
-      return true;
-    }catch(e){ return false; }
+      if (!o || o.v !== 1) return null;
+      if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= QS.length) return null;
+      return { idx: o.idx, score: (typeof o.score === "number" && o.score >= 0 ? o.score : 0), answersRaw: o.answers || {} };
+    }catch(e){ return null; }
+  }
+  function restoreProgress(){
+    var s = readSaved();
+    if (!s) return false;
+    var a = s.answersRaw, arr = [];
+    for (var k in a){
+      if (!a.hasOwnProperty(k)) continue;
+      var i = +k, rec = a[k];
+      if (i >= 0 && i < QS.length && rec && typeof rec.pick === "number") arr[i] = { pick: rec.pick, ok: !!rec.ok };
+    }
+    idx = s.idx;
+    score = s.score;
+    answers = arr;
+    return true;
   }
   function seekEnabledSet(on){
     seekEnabled = on;
@@ -411,7 +418,7 @@
     + '</svg>';
   }
 
-  function renderIntro(){
+  function renderIntro(saved){
     seekEnabledSet(false);
     setBar(0, false);
     pctEl.textContent = "٠٪";
@@ -431,14 +438,35 @@
     pad.appendChild(en);
 
 
-    var b = el("button","btn","ابدأ الاختبار ▶");
-    b.type = "button";
-    b.addEventListener("click", function(){
-      idx = 0; score = 0; answers = [];
-      renderQuestion();
-      window.scrollTo({top:0,behavior:"smooth"});
-    });
-    pad.appendChild(b);
+    if (saved){
+      pad.appendChild(el("p","resume-note","عندك تقدم محفوظ في الاختبار"));
+      var bResume = el("button","btn","كمّل من سؤال " + d(saved.idx + 1));
+      bResume.type = "button";
+      bResume.addEventListener("click", function(){
+        restoreProgress();
+        renderQuestion();
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+      pad.appendChild(bResume);
+      var bFresh = el("button","btn ghost","ابدأ من الأول");
+      bFresh.type = "button";
+      bFresh.addEventListener("click", function(){
+        clearProgress();
+        idx = 0; score = 0; answers = [];
+        renderQuestion();
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+      pad.appendChild(bFresh);
+    } else {
+      var b = el("button","btn","ابدأ الاختبار ▶");
+      b.type = "button";
+      b.addEventListener("click", function(){
+        idx = 0; score = 0; answers = [];
+        renderQuestion();
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+      pad.appendChild(b);
+    }
     pad.appendChild(el("p","bye","بالتوفيق والنجاح"));
     pad.appendChild(el("p","sign","Ali Khalaf"));
     pad.appendChild(el("p","sign-sub","جروب بابل شيت ومراجعه امتحانات رابعه نظم 🎓"));
@@ -1121,11 +1149,7 @@
     screenEl.appendChild(renderReview());
   }
 
-  if (restoreProgress()){
-    renderQuestion();
-  } else {
-    renderIntro();
-  }
+  renderIntro(readSaved());
 })();
 </script>
 </body>
