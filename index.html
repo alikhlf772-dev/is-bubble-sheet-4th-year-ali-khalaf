@@ -245,6 +245,7 @@
   function pct(n){ return d(n) + "٪"; }
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 
+  var SHOW_GEAR = false; // زرار الإعدادات مخفي من الواجهة كلها (الكود بتاعه موجود زي ما هو)
   var TFV = ["✓", "✘"];
   var KEYS = ["أ","ب","ج","د"];
 
@@ -360,7 +361,7 @@
     brand.appendChild(el("b",null,"اختبار أنظمة المعلومات"));
 
     var side2 = el("div","hdrs");
-    if (!opts.hideGear){
+    if (SHOW_GEAR && !opts.hideGear){
       var g = el("button","iconbtn","⚙");
       g.type = "button";
       g.setAttribute("aria-label","إعادة الاختبار");
@@ -1104,6 +1105,7 @@
 </script>
 </body>
 </html>
+
 
 
 
